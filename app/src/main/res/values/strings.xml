@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">BoxUg</string>
+    <string name="menu_inicio">Inicio</string>
+    <string name="menu_inventario">Inventario</string>
+    <string name="menu_ajustes">Ajustes</string>
+</resources>

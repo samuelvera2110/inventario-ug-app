@@ -1,0 +1,13 @@
+========================================
+   REPORTE DE INVENTARIO ACADÉMICO UG
+========================================
+Fecha de emisión: {{FECHA}}
+Responsable: {{RESPONSABLE}}
+Facultad / Área: {{FACULTAD}}
+Periodo Académico: {{PERIODO}}
+----------------------------------------
+Total de ítems: {{TOTAL_ITEMS}}
+Total de unidades: {{TOTAL_UNIDADES}}
+----------------------------------------
+
+{{DETALLE_MATERIALES}}

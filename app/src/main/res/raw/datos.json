@@ -1,0 +1,72 @@
+[
+  {
+    "nombre": "Proyector Epson PowerLite X49",
+    "categoria": "Equipos",
+    "cantidad": 3,
+    "ubicacion": "Laboratorio de Redes 201",
+    "observacion": "Incluye cable HDMI, cable de poder y control remoto operativo"
+  },
+  {
+    "nombre": "Kit Arduino Uno R3",
+    "categoria": "Laboratorio",
+    "cantidad": 15,
+    "ubicacion": "Laboratorio de Hardware y Embebidos",
+    "observacion": "Cajas completas con protoboard, resistencias y cables jumper"
+  },
+  {
+    "nombre": "Ingeniería de Software - Sommerville (10ma Ed.)",
+    "categoria": "Libros",
+    "cantidad": 8,
+    "ubicacion": "Biblioteca Facultad - Estante B4",
+    "observacion": "Ejemplares en buen estado para consulta en sala"
+  },
+  {
+    "nombre": "Marcadores acrílicos recargables",
+    "categoria": "Suministros",
+    "cantidad": 24,
+    "ubicacion": "",
+    "observacion": ""
+  },
+  {
+    "nombre": "Switch Cisco Catalyst 2960 24 Puertos",
+    "categoria": "Equipos",
+    "cantidad": 4,
+    "ubicacion": "Rack Principal - Sala de Servidores",
+    "observacion": "Configurados para prácticas de VLAN y enrutamiento"
+  },
+  {
+    "nombre": "Osciloscopio Digital Tektronix TBS1052B",
+    "categoria": "Laboratorio",
+    "cantidad": 2,
+    "ubicacion": "Laboratorio de Electrónica 104",
+    "observacion": "Incluye dos sondas pasivas calibradas"
+  },
+  {
+    "nombre": "Clean Code - Robert C. Martin",
+    "categoria": "Libros",
+    "cantidad": 5,
+    "ubicacion": "Biblioteca Facultad - Estante A2",
+    "observacion": "Edición en español, tapa blanda"
+  },
+  {
+    "nombre": "Cable UTP Categoría 6 (Caja 305m)",
+    "categoria": "Suministros",
+    "cantidad": 2,
+    "ubicacion": "Bodega de Soporte Técnico",
+    "observacion": "Color azul, conductor 100% cobre"
+  },
+  {
+    "nombre": "Laptop Dell Latitude 5430",
+    "categoria": "Equipos",
+    "cantidad": 6,
+    "ubicacion": "Aula Multimedia 302",
+    "observacion": "Core i7, 16GB RAM, cargador original etiquetado"
+  },
+  {
+    "nombre": "Conectores RJ45 Cat 6 (Funda x100)",
+    "categoria": "Suministros",
+    "cantidad": 10,
+    "ubicacion": "",
+    "observacion": "Para prácticas de ponchado de red"
+  }
+]

@@ -1,0 +1,52 @@
+# Archivos generados por la compilación y APK
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Archivos compilados de Java y DEX
+*.class
+*.dex
+
+# Carpetas de compilación (Build)
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Configuraciones locales de la máquina (rutas del SDK de cada integrante)
+local.properties
+
+# Archivos específicos de Android Studio / IntelliJ IDEA
+*.iml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/libraries
+.idea/caches
+.idea/modules.xml
+.idea/navEditor.xml
+.idea/compiler.xml
+.idea/encodings.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/*.iml
+
+# Archivos de registro (Logs) y temporales
+*.log
+hs_err_pid*
+replay_pid*
+
+# Archivos de sistema operativo (Windows / macOS / Linux)
+.DS_Store
+Thumbs.db
+desktop.ini

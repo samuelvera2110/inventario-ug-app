@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ug_azul_primario">#0B5698</color>
+    <color name="ug_azul_oscuro">#073B6B</color>
+    <color name="ug_azul_contenedor">#E3EFFA</color>
+    <color name="ug_celeste_acento">#15B5DC</color>
+    <color name="ug_celeste_contenedor">#E0F7FC</color>
+    <color name="fondo_app">#F4F7FA</color>
+    <color name="superficie_blanca">#FFFFFF</color>
+    <color name="borde_sutil">#D5DFEB</color>
+    <color name="texto_primario">#1A2433</color>
+    <color name="texto_secundario">#5A6B82</color>
+    <color name="estado_exito">#15803D</color>
+    <color name="estado_advertencia">#D97706</color>
+    <color name="estado_error">#DC2626</color>
+</resources>
