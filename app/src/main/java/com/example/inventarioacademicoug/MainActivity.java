@@ -16,9 +16,10 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import com.example.inventarioacademicoug.db.LocalPreferenciasRepository;
 import com.example.inventarioacademicoug.db.SqliteMaterialRepository;
 import com.example.inventarioacademicoug.helpers.DatabaseSeeder;
-import com.example.inventarioacademicoug.helpers.NavigationHelper;
+import com.example.inventarioacademicoug.model.PreferenciasResponsable;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -48,21 +49,31 @@ public class MainActivity extends AppCompatActivity {
             layoutSplash.setVisibility(View.GONE);
         }
 
-
         /* TODO EQUIPO (SOLO DESARROLLO): Precarga 10 materiales de prueba desde
         *  res/raw/datos.json si la BD está vacía para que puedan probar sus
         *  pantallas sin llenar formularios a mano.
         *  IMPORTANTE: Comentar esta línea antes de generar el APK final y grabar
         *   el video de entrega para demostrar el registro desde cero.
         */
-        DatabaseSeeder.precargarSiEstaVacia(this, new SqliteMaterialRepository(this));
+        //DatabaseSeeder.precargarSiEstaVacia(this, new SqliteMaterialRepository(this));
 
-        NavigationHelper.configurarNavigation(this, R.id.navInicio);
     }
 
     @Override
     protected void onResume() {
         super.onResume();
-        NavigationHelper.configurarNavigation(this, R.id.navInicio);
+        int totalMateriales = new SqliteMaterialRepository(this).obtenerTodos().size();
+        PreferenciasResponsable prefs = new LocalPreferenciasRepository(this).obtener();
+
+        TextView tvConteoMats = findViewById(R.id.tvConteoMateriales);
+        TextView tvResponsable = findViewById(R.id.tvNombreResponsable);
+        tvConteoMats.setText(String.valueOf(totalMateriales));
+
+        String nombreResponsable = (prefs != null) ? prefs.getResponsable() : null;
+        if (nombreResponsable != null && !nombreResponsable.trim().isEmpty()) {
+            tvResponsable.setText(nombreResponsable);
+        } else {
+            tvResponsable.setText(R.string.val_sin_responsable);
+        }
     }
 }
