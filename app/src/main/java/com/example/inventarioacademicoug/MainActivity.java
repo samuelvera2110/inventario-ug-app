@@ -1,5 +1,6 @@
 package com.example.inventarioacademicoug;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
@@ -16,6 +17,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import com.example.inventarioacademicoug.activities.PreferenciasActivity;
 import com.example.inventarioacademicoug.db.LocalPreferenciasRepository;
 import com.example.inventarioacademicoug.db.SqliteMaterialRepository;
 import com.example.inventarioacademicoug.helpers.DatabaseSeeder;
@@ -49,11 +51,19 @@ public class MainActivity extends AppCompatActivity {
             layoutSplash.setVisibility(View.GONE);
         }
 
+        View btnPreferencias = findViewById(R.id.btnPreferencias);
+        if (btnPreferencias != null) {
+            btnPreferencias.setOnClickListener(v -> {
+                Intent intent = new Intent(MainActivity.this, PreferenciasActivity.class);
+                startActivity(intent);
+            });
+        }
+
         /* TODO EQUIPO (SOLO DESARROLLO): Precarga 10 materiales de prueba desde
-        *  res/raw/datos.json si la BD está vacía para que puedan probar sus
-        *  pantallas sin llenar formularios a mano.
-        *  IMPORTANTE: Comentar esta línea antes de generar el APK final y grabar
-        *   el video de entrega para demostrar el registro desde cero.
+-  res/raw/datos.json si la BD está vacía para que puedan probar sus
+-  pantallas sin llenar formularios a mano.
+-  IMPORTANTE: Comentar esta línea antes de generar el APK final y grabar
+-   el video de entrega para demostrar el registro desde cero.
         */
         //DatabaseSeeder.precargarSiEstaVacia(this, new SqliteMaterialRepository(this));
 

@@ -8,4 +8,15 @@
     <string name="btn_ir_inventario">Inventario</string>
     <string name="btn_preferencias">Preferencias</string>
     <string name="btn_ver_reporte">Reportes</string>
+    <string name="titulo_preferencias">Preferencias</string>
+    <string name="subtitulo_preferencias">Configura los datos del responsable y periodo actual</string>
+    <string name="label_responsable">Nombre del Responsable *</string>
+    <string name="hint_responsable">Ej. Joan Naranjo</string>
+    <string name="label_facultad_area">Facultad / Área (UG)</string>
+    <string name="hint_facultad_area">Ej. Ciencias Matemáticas y Físicas</string>
+    <string name="label_periodo_academico">Periodo Académico</string>
+    <string name="hint_periodo_academico">Ej. 2026-2027 CII</string>
+    <string name="btn_guardar_preferencias">Guardar Preferencias</string>
+    <string name="error_responsable_requerido">Ingresa el nombre del responsable</string>
+    <string name="msg_preferencias_guardadas">Preferencias guardadas correctamente</string>
 </resources>
