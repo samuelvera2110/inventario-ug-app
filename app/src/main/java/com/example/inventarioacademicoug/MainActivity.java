@@ -17,10 +17,10 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import com.example.inventarioacademicoug.activities.FormularioItemActivity;
 import com.example.inventarioacademicoug.activities.PreferenciasActivity;
 import com.example.inventarioacademicoug.db.LocalPreferenciasRepository;
 import com.example.inventarioacademicoug.db.SqliteMaterialRepository;
-import com.example.inventarioacademicoug.helpers.DatabaseSeeder;
 import com.example.inventarioacademicoug.model.PreferenciasResponsable;
 
 public class MainActivity extends AppCompatActivity {
@@ -51,6 +51,14 @@ public class MainActivity extends AppCompatActivity {
             layoutSplash.setVisibility(View.GONE);
         }
 
+        View btnRegistrarMaterial = findViewById(R.id.btnRegistrarMaterial);
+        if (btnRegistrarMaterial != null) {
+            btnRegistrarMaterial.setOnClickListener(v -> {
+                Intent intent = new Intent(MainActivity.this, FormularioItemActivity.class);
+                startActivity(intent);
+            });
+        }
+
         View btnPreferencias = findViewById(R.id.btnPreferencias);
         if (btnPreferencias != null) {
             btnPreferencias.setOnClickListener(v -> {
@@ -66,7 +74,6 @@ public class MainActivity extends AppCompatActivity {
 -   el video de entrega para demostrar el registro desde cero.
         */
         //DatabaseSeeder.precargarSiEstaVacia(this, new SqliteMaterialRepository(this));
-
     }
 
     @Override

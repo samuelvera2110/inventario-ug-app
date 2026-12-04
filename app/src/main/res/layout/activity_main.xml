@@ -242,7 +242,27 @@
                     app:strokeColor="@color/borde_sutil"
                     app:strokeWidth="1dp" />
 
-                <!-- 3. Botón Secundario: Generar reporte (Outlined ligero) -->
+                <!-- 3. Botón Secundario: Formulario para Crear o Editar (Outlined ligero) -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRegistrarMaterial"
+                    style="?attr/materialButtonOutlinedStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/btn_registrar_material"
+                    android:textColor="@color/texto_secundario"
+                    android:textSize="14sp"
+                    android:textStyle="normal"
+                    app:backgroundTint="@android:color/transparent"
+                    app:cornerRadius="12dp"
+                    app:icon="@drawable/ic_clipboard_list"
+                    app:iconGravity="textStart"
+                    app:iconPadding="8dp"
+                    app:iconSize="18dp"
+                    app:iconTint="@color/texto_secundario"
+                    app:strokeColor="@color/borde_sutil"
+                    app:strokeWidth="1dp" />
+                <!-- 4. Botón Secundario: Generar reporte (Outlined ligero) -->
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btnVerReporte"
                     style="?attr/materialButtonOutlinedStyle"
