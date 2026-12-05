@@ -23,6 +23,8 @@
     <string name="btn_guardar_preferencias">Guardar Preferencias</string>
     <string name="error_responsable_requerido">Ingresa el nombre del responsable</string>
     <string name="msg_preferencias_guardadas">Preferencias guardadas correctamente</string>
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_preferencias">Preferencias</string>
 
     <!-- FormularioItemActivity -->
     <string name="titulo_registrar_material">Registrar material</string>

@@ -1,10 +1,12 @@
 package com.example.inventarioacademicoug.activities;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.text.TextUtils;
 import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
+import android.widget.LinearLayout;
 import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
@@ -13,6 +15,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import com.example.inventarioacademicoug.MainActivity;
 import com.example.inventarioacademicoug.R;
 import com.example.inventarioacademicoug.db.IPreferenciasRepository;
 import com.example.inventarioacademicoug.db.LocalPreferenciasRepository;
@@ -43,6 +46,7 @@ public class PreferenciasActivity extends AppCompatActivity {
 
         preferenciasRepository = new LocalPreferenciasRepository(this);
         initViews();
+        configurarBottomNav();
         cargarPreferenciasGuardadas();
 
         btnGuardarPreferencias.setOnClickListener(v -> guardarPreferencias());
@@ -53,6 +57,26 @@ public class PreferenciasActivity extends AppCompatActivity {
         edtFacultadArea = findViewById(R.id.edtFacultadArea);
         edtPeriodoAcademico = findViewById(R.id.edtPeriodoAcademico);
         btnGuardarPreferencias = findViewById(R.id.btnGuardarPreferencias);
+    }
+
+    private void configurarBottomNav() {
+        LinearLayout btnNavInicio = findViewById(R.id.btnNavInicio);
+        LinearLayout btnNavPreferencias = findViewById(R.id.btnNavPreferencias);
+
+        if (btnNavInicio != null) {
+            btnNavInicio.setOnClickListener(v -> {
+                Intent intent = new Intent(this, MainActivity.class);
+                intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+                startActivity(intent);
+                finish();
+            });
+        }
+
+        if (btnNavPreferencias != null) {
+            btnNavPreferencias.setOnClickListener(v -> {
+                // Ya estamos en PreferenciasActivity
+            });
+        }
     }
 
     private void cargarPreferenciasGuardadas() {
