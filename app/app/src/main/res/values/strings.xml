@@ -1,0 +1,108 @@
+<resources>
+    <!-- App y MainActivity -->
+    <string name="app_name">BoxUg</string>
+    <string name="app_titulo">BoxUg: Sistema de inventario</string>
+    <string name="lbl_materiales_registrados">Materiales registrados</string>
+    <string name="lbl_responsable_asignado">Responsable asignado</string>
+    <string name="val_conteo_inicial">0</string>
+    <string name="val_sin_responsable">Sin asignar</string>
+    <string name="btn_ir_inventario">Inventario</string>
+    <string name="btn_preferencias">Preferencias</string>
+    <string name="btn_registrar_material">Registrar material</string>
+    <string name="btn_ver_reporte">Reportes</string>
+
+    <!-- PreferenciasActivity -->
+    <string name="titulo_preferencias">Preferencias</string>
+    <string name="subtitulo_preferencias">Configura los datos del responsable y periodo actual</string>
+    <string name="label_responsable">Nombre del Responsable *</string>
+    <string name="hint_responsable">Ej. Joan Naranjo</string>
+    <string name="label_facultad_area">Facultad / Área (UG)</string>
+    <string name="hint_facultad_area">Ej. Ciencias Matemáticas y Físicas</string>
+    <string name="label_periodo_academico">Periodo Académico</string>
+    <string name="hint_periodo_academico">Ej. 2026-2027 CII</string>
+    <string name="btn_guardar_preferencias">Guardar Preferencias</string>
+    <string name="error_responsable_requerido">Ingresa el nombre del responsable</string>
+    <string name="msg_preferencias_guardadas">Preferencias guardadas correctamente</string>
+
+    <!-- FormularioItemActivity -->
+    <string name="titulo_registrar_material">Registrar material</string>
+    <string name="titulo_editar_material">Editar material</string>
+    <string name="subtitulo_formulario_item">Completa los datos del material académico</string>
+    <string name="label_nombre_material">Nombre del material *</string>
+    <string name="hint_nombre_material">Ej. Multímetro digital Fluke</string>
+    <string name="label_categoria_material">Categoría *</string>
+    <string name="label_cantidad_material">Cantidad *</string>
+    <string name="hint_cantidad_material">Ej. 5</string>
+    <string name="label_ubicacion_material">Ubicación (opcional)</string>
+    <string name="hint_ubicacion_material">Ej. Laboratorio de Redes - Bloque B</string>
+    <string name="label_observacion_material">Observaciones (opcional)</string>
+    <string name="hint_observacion_material">Ej. Incluye cable de prueba y estuche</string>
+    <string name="btn_guardar_material">Guardar material</string>
+    <string name="btn_actualizar_material">Actualizar material</string>
+    <string name="btn_cancelar_formulario">Cancelar</string>
+    <string name="error_nombre_requerido">Ingresa el nombre del material</string>
+    <string name="error_categoria_requerida">Selecciona una categoría válida</string>
+    <string name="error_cantidad_invalida">Ingresa un número entero mayor que cero</string>
+    <string name="msg_material_guardado">Material registrado correctamente</string>
+    <string name="msg_material_actualizado">Material actualizado correctamente</string>
+    <string name="msg_error_guardar_material">No se pudo guardar el material</string>
+    <string name="msg_error_cargar_material">No se encontró el material a editar</string>
+
+    <string-array name="categorias_material">
+        <item>Selecciona una categoría</item>
+        <item>Equipos</item>
+        <item>Libros</item>
+        <item>Laboratorio</item>
+        <item>Suministros</item>
+        <item>Aula</item>
+    </string-array>
+
+    <!-- ListaItemsActivity -->
+    <string name="titulo_inventario">Inventario</string>
+    <string name="hint_buscar_material">Buscar por nombre o categoría…</string>
+    <string name="cd_agregar_material">Registrar nuevo material</string>
+    <string name="msg_lista_vacia">Aún no hay materiales registrados.\nToca + para registrar el primero.</string>
+    <string name="msg_sin_resultados">No se encontraron materiales con ese filtro.</string>
+    <string name="fmt_cantidad_item">Cant: %1$d</string>
+    <string name="btn_generar_reporte">Generar reporte (.txt) y compartir</string>
+    <string name="msg_reporte_vacio">No hay materiales para generar el reporte</string>
+    <string name="msg_reporte_generado">Reporte guardado en los archivos locales</string>
+    <string name="msg_error_reporte">No se pudo generar el reporte</string>
+    <string name="titulo_compartir_reporte">Compartir reporte de inventario</string>
+    <string name="asunto_reporte">Reporte de inventario académico UG</string>
+
+    <plurals name="contador_materiales">
+        <item quantity="one">%1$d material</item>
+        <item quantity="other">%1$d materiales</item>
+    </plurals>
+
+    <string-array name="filtros_categoria">
+        <item>Todas las categorías</item>
+        <item>Equipos</item>
+        <item>Libros</item>
+        <item>Laboratorio</item>
+        <item>Suministros</item>
+        <item>Aula</item>
+    </string-array>
+
+    <!-- DetalleItemActivity -->
+    <string name="titulo_detalle_material">Detalle del material</string>
+    <string name="det_label_id">ID</string>
+    <string name="det_label_nombre">Nombre</string>
+    <string name="det_label_categoria">Categoría</string>
+    <string name="det_label_cantidad">Cantidad</string>
+    <string name="det_label_ubicacion">Ubicación</string>
+    <string name="det_label_observaciones">Observaciones</string>
+    <string name="det_label_fecha">Fecha de registro</string>
+    <string name="val_sin_ubicacion">Sin ubicación</string>
+    <string name="val_sin_observaciones">Sin observaciones</string>
+    <string name="btn_editar_registro">Editar registro</string>
+    <string name="btn_eliminar_registro">Eliminar registro</string>
+    <string name="dialogo_eliminar_titulo">¿Confirmar eliminación?</string>
+    <string name="dialogo_eliminar_mensaje">Se eliminará «%1$s» de forma permanente. Esta acción no se puede deshacer.</string>
+    <string name="btn_confirmar_eliminar">Eliminar</string>
+    <string name="btn_cancelar_dialogo">Cancelar</string>
+    <string name="msg_material_eliminado">Material eliminado correctamente</string>
+    <string name="msg_error_eliminar_material">No se pudo eliminar el material</string>
+    <string name="msg_material_no_encontrado">No se encontró el material solicitado</string>
+</resources>

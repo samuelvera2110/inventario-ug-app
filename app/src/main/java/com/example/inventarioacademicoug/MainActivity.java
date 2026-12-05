@@ -18,9 +18,11 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import com.example.inventarioacademicoug.activities.FormularioItemActivity;
+import com.example.inventarioacademicoug.activities.ListaItemsActivity;
 import com.example.inventarioacademicoug.activities.PreferenciasActivity;
 import com.example.inventarioacademicoug.db.LocalPreferenciasRepository;
 import com.example.inventarioacademicoug.db.SqliteMaterialRepository;
+import com.example.inventarioacademicoug.helpers.AppContract;
 import com.example.inventarioacademicoug.model.PreferenciasResponsable;
 
 public class MainActivity extends AppCompatActivity {
@@ -55,6 +57,23 @@ public class MainActivity extends AppCompatActivity {
         if (btnRegistrarMaterial != null) {
             btnRegistrarMaterial.setOnClickListener(v -> {
                 Intent intent = new Intent(MainActivity.this, FormularioItemActivity.class);
+                startActivity(intent);
+            });
+        }
+
+        View btnIrInventario = findViewById(R.id.btnIrInventario);
+        if (btnIrInventario != null) {
+            btnIrInventario.setOnClickListener(v -> {
+                Intent intent = new Intent(MainActivity.this, ListaItemsActivity.class);
+                startActivity(intent);
+            });
+        }
+
+        View btnVerReporte = findViewById(R.id.btnVerReporte);
+        if (btnVerReporte != null) {
+            btnVerReporte.setOnClickListener(v -> {
+                Intent intent = new Intent(MainActivity.this, ListaItemsActivity.class);
+                intent.putExtra(AppContract.EXTRA_GENERAR_REPORTE, true);
                 startActivity(intent);
             });
         }

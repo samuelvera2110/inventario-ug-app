@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_app"
+    tools:context=".activities.DetalleItemActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarDetalle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/ug_azul_primario"
+        app:elevation="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/topAppBarDetalle"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@color/ug_azul_primario"
+            app:navigationIcon="?attr/homeAsUpIndicator"
+            app:navigationIconTint="@color/superficie_blanca"
+            app:title="@string/titulo_detalle_material"
+            app:titleTextColor="@color/superficie_blanca" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/appBarDetalle">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardDetalleMaterial"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/superficie_blanca"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="2dp"
+                app:strokeColor="@color/borde_sutil"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="18dp">
+
+                    <TextView
+                        android:id="@+id/tvLabelId"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="0dp"
+                        android:text="@string/det_label_id"
+                        android:textColor="@color/texto_secundario"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tvDetalleId"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="@color/texto_primario"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tvLabelNombre"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:text="@string/det_label_nombre"
+                        android:textColor="@color/texto_secundario"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tvDetalleNombre"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="@color/texto_primario"
+                        android:textSize="17sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvLabelCategoria"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:text="@string/det_label_categoria"
+                        android:textColor="@color/texto_secundario"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tvDetalleCategoria"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="@color/texto_primario"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tvLabelCantidad"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:text="@string/det_label_cantidad"
+                        android:textColor="@color/texto_secundario"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tvDetalleCantidad"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="@color/texto_primario"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tvLabelUbicacion"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:text="@string/det_label_ubicacion"
+                        android:textColor="@color/texto_secundario"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tvDetalleUbicacion"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="@color/texto_primario"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tvLabelObservaciones"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:text="@string/det_label_observaciones"
+                        android:textColor="@color/texto_secundario"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tvDetalleObservaciones"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="@color/texto_primario"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tvLabelFecha"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:text="@string/det_label_fecha"
+                        android:textColor="@color/texto_secundario"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tvDetalleFecha"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="@color/texto_primario"
+                        android:textSize="15sp" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEditarRegistro"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="24dp"
+                android:text="@string/btn_editar_registro"
+                android:textColor="@color/superficie_blanca"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/ug_azul_primario"
+                app:cornerRadius="12dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEliminarRegistro"
+                style="?attr/materialButtonOutlinedStyle"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:text="@string/btn_eliminar_registro"
+                android:textColor="@color/estado_error"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/estado_error"
+                app:strokeWidth="1dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

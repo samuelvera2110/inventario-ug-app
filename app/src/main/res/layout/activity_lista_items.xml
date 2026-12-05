@@ -5,6 +5,159 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/fondo_app"
     tools:context=".activities.ListaItemsActivity">
+
+    <!-- Barra superior -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLista"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/ug_azul_primario"
+        app:elevation="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/topAppBarLista"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@color/ug_azul_primario"
+            app:navigationIcon="?attr/homeAsUpIndicator"
+            app:navigationIconTint="@color/superficie_blanca"
+            app:title="@string/titulo_inventario"
+            app:titleTextColor="@color/superficie_blanca" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- Búsqueda (RF-04) y filtro por categoría -->
+    <LinearLayout
+        android:id="@+id/layoutFiltros"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/appBarLista">
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilBuscarMaterial"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_buscar_material"
+            app:endIconMode="clear_text"
+            app:startIconDrawable="@drawable/ic_buscar">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtBuscarMaterial"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:imeOptions="actionSearch"
+                android:inputType="text"
+                android:maxLines="1"
+                android:textSize="15sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_spinner_borde"
+            android:paddingHorizontal="12dp">
+
+            <Spinner
+                android:id="@+id/spnFiltroCategoria"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:spinnerMode="dropdown" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvContadorMateriales"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="6dp"
+            android:textColor="@color/texto_secundario"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- Lista de materiales -->
+    <ListView
+        android:id="@+id/lvMateriales"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="10dp"
+        android:paddingHorizontal="16dp"
+        android:paddingBottom="88dp"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toTopOf="@id/layoutAccionesLista"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layoutFiltros" />
+
+    <!-- Estado vacío -->
+    <TextView
+        android:id="@+id/tvListaVacia"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingHorizontal="32dp"
+        android:textColor="@color/texto_secundario"
+        android:textSize="15sp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/layoutAccionesLista"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layoutFiltros" />
+
+    <!-- Barra inferior: generar reporte y compartir -->
+    <LinearLayout
+        android:id="@+id/layoutAccionesLista"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_barra_acciones"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGenerarReporte"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="@string/btn_generar_reporte"
+            android:textColor="@color/superficie_blanca"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/ug_azul_primario"
+            app:cornerRadius="12dp"
+            app:icon="@drawable/ic_reporte"
+            app:iconGravity="textStart"
+            app:iconPadding="8dp"
+            app:iconSize="18dp"
+            app:iconTint="@color/superficie_blanca" />
+    </LinearLayout>
+
+    <!-- FAB: registrar nuevo material -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAgregarMaterial"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="@string/cd_agregar_material"
+        app:backgroundTint="@color/ug_celeste_acento"
+        app:layout_constraintBottom_toTopOf="@id/layoutAccionesLista"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:srcCompat="@drawable/ic_agregar"
+        app:tint="@color/superficie_blanca" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

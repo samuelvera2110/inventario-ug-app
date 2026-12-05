@@ -23,4 +23,5 @@ public final class AppContract {
     public static final String ARCHIVO_EXTERNO = "reporte_inventario.txt";
     public static final String EXTRA_MATERIAL_ID = "extra_material_id";
     public static final String EXTRA_MODO_EDICION = "extra_modo_edicion";
+    public static final String EXTRA_GENERAR_REPORTE = "extra_generar_reporte";
 }
