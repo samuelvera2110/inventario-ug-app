@@ -92,7 +92,7 @@ public class MainActivity extends AppCompatActivity {
 -  IMPORTANTE: Comentar esta línea antes de generar el APK final y grabar
 -   el video de entrega para demostrar el registro desde cero.
         */
-        //DatabaseSeeder.precargarSiEstaVacia(this, new SqliteMaterialRepository(this));
+        DatabaseSeeder.precargarSiEstaVacia(this, new SqliteMaterialRepository(this));
     }
 
     @Override
